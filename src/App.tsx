@@ -1,13 +1,22 @@
+import * as SC from "./AppStyled";
+import BurgerBtn from "./components/BurgerBtn/BurgerBtn";
+import Intro from "./components/Intro/Intro";
+import Logo from "./components/Logo/Logo";
+import Header from "./layouts/Header/Header";
+import SharedLayout from "./layouts/SharedLayout/SharedLayout";
 
-import * as SC from "./AppStyled"
-
-const App:React.FC = () => {
-
+const App: React.FC = () => {
   return (
-   <SC.AppCon>
+    <SC.AppCon>
+      <Header>
+        <Logo/>
+        <BurgerBtn/>
+      </Header>
+      <SharedLayout>
+        <Intro/>
+      </SharedLayout>
+    </SC.AppCon>
+  );
+};
 
-   </SC.AppCon>
-  )
-}
-
-export default App
+export default App;
