@@ -1,5 +1,6 @@
 import * as SC from "./AppStyled";
 import BurgerBtn from "./components/BurgerBtn/BurgerBtn";
+import Features from "./components/Features/Features";
 import Intro from "./components/Intro/Intro";
 import Logo from "./components/Logo/Logo";
 import Header from "./layouts/Header/Header";
@@ -14,6 +15,7 @@ const App: React.FC = () => {
       </Header>
       <SharedLayout>
         <Intro/>
+        <Features/>
       </SharedLayout>
     </SC.AppCon>
   );
