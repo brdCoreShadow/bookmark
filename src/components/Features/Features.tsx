@@ -18,30 +18,18 @@ const Features: React.FC = () => {
         </p>
       </SC.ContentCon>
       <ul>
-        <SC.Item   isChecked={checked === "simple" ? true : false}>
-          <button
-            type="button"
-            onClick={() => handleChecked("simple")}
-          
-          >
+        <SC.Item isChecked={checked === "simple" ? true : false}>
+          <button type="button" onClick={() => handleChecked("simple")}>
             Simple Bookmarking
           </button>
         </SC.Item>
-        <SC.Item  isChecked={checked === "speedy" ? true : false}>
-          <button
-            type="button"
-            onClick={() => handleChecked("speedy")}
-           
-          >
+        <SC.Item isChecked={checked === "speedy" ? true : false}>
+          <button type="button" onClick={() => handleChecked("speedy")}>
             Speedy Searching
           </button>
         </SC.Item>
         <SC.Item isChecked={checked === "sharing" ? true : false}>
-          <button
-            type="button"
-            onClick={() => handleChecked("sharing")}
-            
-          >
+          <button type="button" onClick={() => handleChecked("sharing")}>
             Easy Sharing
           </button>
         </SC.Item>

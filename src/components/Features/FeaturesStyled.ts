@@ -33,7 +33,6 @@ export const List = styled.ul``;
 
 export const Item = styled.li<IStyledProps>`
   padding-top: 20px;
-  padding-bottom: 20px;
 
   text-align: center;
 
@@ -46,6 +45,8 @@ export const Item = styled.li<IStyledProps>`
   & > button {
     width: 143px;
 
+    padding-bottom: 16px;
+
     font-size: 16px;
     line-height: 1.1;
     letter-spacing: 0.53px;
@@ -53,5 +54,7 @@ export const Item = styled.li<IStyledProps>`
     color: #242A45;
 
     background-color: transparent;
+
+    border-bottom: ${({isChecked}) => isChecked ? "1px solid #FA5959" : null};
   }
 `;
