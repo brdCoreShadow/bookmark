@@ -51,10 +51,22 @@ export const Item = styled.li<IStyledProps>`
     line-height: 1.1;
     letter-spacing: 0.53px;
 
-    color: #242A45;
+    color: #242a45;
 
     background-color: transparent;
 
-    border-bottom: ${({isChecked}) => isChecked ? "1px solid #FA5959" : null};
+    border-bottom: ${({ isChecked }) =>
+      isChecked ? "1px solid #FA5959" : null};
+    transition: color 0.3s;
+
+    &:hover,
+    &:focus,
+    &:active {
+      cursor: pointer;
+
+      color: #fa5959;
+
+      transition: color 0.3s;
+    }
   }
 `;
