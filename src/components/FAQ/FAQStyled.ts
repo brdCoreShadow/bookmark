@@ -4,7 +4,6 @@ export const FAQCon = styled.div`
   margin-bottom: 124px;
 
   text-align: center;
-
 `;
 
 export const ContentCon = styled.div`
@@ -34,26 +33,42 @@ export const ContentCon = styled.div`
 `;
 
 export const List = styled.ul`
-margin-bottom: 48px;
-`
+  margin-bottom: 48px;
+`;
 
 export const FAQBtn = styled.button`
-width: 114px;
+  width: 114px;
 
-margin-left: auto;
-margin-right: auto;
+  margin-left: auto;
+  margin-right: auto;
 
-padding-top: 10px;
-padding-bottom: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
 
-font-size: 14px;
-line-height: 2;
-font-weight: 500;
-letter-spacing: 0.25px;
+  font-size: 14px;
+  line-height: 2;
+  font-weight: 500;
+  letter-spacing: 0.25px;
 
-color: #fff;
+  color: #fff;
 
-background-color: #5267DF;
+  background-color: #5267df;
 
-border-radius: 6px;
-`
+  border-radius: 6px;
+
+  transition: all 0.3s;
+
+  &:hover,
+  &:focus,
+  &:active {
+    cursor: pointer;
+
+    color: #5267df;
+
+    background-color: #fff;
+
+    border: 1px solid #5267df;
+
+    transition: all 0.3s;
+  }
+`;
