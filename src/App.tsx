@@ -5,6 +5,7 @@ import ContactUs from "./components/ContactUs/ContactUs";
 import Extensions from "./components/Extensions/Extensions";
 import FAQ from "./components/FAQ/FAQ";
 import Features from "./components/Features/Features";
+import FooterLinks from "./components/FooterLinks/FooterLinks";
 import Intro from "./components/Intro/Intro";
 import Logo from "./components/Logo/Logo";
 import Footer from "./layouts/Footer/Footer";
@@ -15,7 +16,7 @@ const App: React.FC = () => {
   return (
     <SC.AppCon>
       <Header>
-        <Logo/>
+        <Logo location="header"/>
         <BurgerBtn/>
       </Header>
       <SharedLayout>
@@ -27,6 +28,7 @@ const App: React.FC = () => {
       </SharedLayout>
       <Footer>
         <ContactUs/>
+        <FooterLinks/>
       </Footer>
     </SC.AppCon>
   );

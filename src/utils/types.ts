@@ -11,3 +11,7 @@ export interface IQuestionItem {
     question:string,
     answer:string,
 }
+
+export interface ILogo {
+    location:string;
+}
