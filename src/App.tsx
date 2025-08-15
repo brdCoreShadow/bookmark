@@ -2,6 +2,7 @@ import * as SC from "./AppStyled";
 import Bookmark from "./components/Bookmark/Bookmark";
 import BurgerBtn from "./components/BurgerBtn/BurgerBtn";
 import Extensions from "./components/Extensions/Extensions";
+import FAQ from "./components/FAQ/FAQ";
 import Features from "./components/Features/Features";
 import Intro from "./components/Intro/Intro";
 import Logo from "./components/Logo/Logo";
@@ -20,6 +21,7 @@ const App: React.FC = () => {
         <Features/>
         <Bookmark/>
         <Extensions/>
+        <FAQ/>
       </SharedLayout>
     </SC.AppCon>
   );

@@ -19,31 +19,31 @@ const Extensions: React.FC = () => {
           <SC.PicThumb>
             <img src={googlePic} alt="google" />
           </SC.PicThumb>
-          <div>
+          <SC.ItemContentCon>
             <h3>Add to Chrome</h3>
             <p>Minimum version 62</p>
-          </div>
-          <button type="button">Add & Install Extension</button>
+          </SC.ItemContentCon>
+          <SC.ExtensionsBtn type="button">Add & Install Extension</SC.ExtensionsBtn>
         </li>
         <li>
           <SC.PicThumb>
             <img src={firefoxPic} alt="firefox" />
           </SC.PicThumb>
-          <div>
+          <SC.ItemContentCon>
             <h3>Add to Firefox</h3>
             <p>Minimum version 55</p>
-          </div>
-          <button type="button">Add & Install Extension</button>
+          </SC.ItemContentCon>
+          <SC.ExtensionsBtn type="button">Add & Install Extension</SC.ExtensionsBtn>
         </li>
         <li>
           <SC.PicThumb>
             <img src={operaPic} alt="opera" />
           </SC.PicThumb>
-          <div>
+          <SC.ItemContentCon>
             <h3>Add to Opera</h3>
             <p>Minimum version 46</p>
-          </div>
-          <button type="button">Add & Install Extension</button>
+          </SC.ItemContentCon>
+          <SC.ExtensionsBtn type="button">Add & Install Extension</SC.ExtensionsBtn>
         </li>
       </SC.List>
     </SC.ExtensionsCon>
