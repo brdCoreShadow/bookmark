@@ -1,5 +1,6 @@
 import * as SC from "./FAQStyled";
 import { questions } from "../../utils/db";
+import FAQItem from "../FAQItem/FAQItem";
 
 const FAQ: React.FC = () => {
   return (
@@ -11,17 +12,13 @@ const FAQ: React.FC = () => {
           answered please feel free to email us.
         </p>
       </SC.ContentCon>
-
-      <ul>
+      <SC.List>
         {questions.map(({ id, question, answer }) => (
-          <li key={id}>
-            <h5>{question}</h5>
-            <p>{answer}</p>
-          </li>
+          <FAQItem key={id} id={id} question={question} answer={answer}/>
         ))}
-      </ul>
+      </SC.List>
 
-      <button type="button">More Info</button>
+      <SC.FAQBtn type="button">More Info</SC.FAQBtn>
     </SC.FAQCon>
   );
 };

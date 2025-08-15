@@ -5,3 +5,9 @@ export interface IChildProps {
 export interface IStyledProps {
     isChecked:boolean;
 }
+
+export interface IQuestionItem {
+    id:number,
+    question:string,
+    answer:string,
+}
