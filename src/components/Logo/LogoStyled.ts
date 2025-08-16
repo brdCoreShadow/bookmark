@@ -1,7 +1,7 @@
 import styled from "@emotion/styled";
-import type { ILogo } from "../../utils/types";
+import type { ILocation } from "../../utils/types";
 
-export const LogoCon = styled.div<ILogo>`
+export const LogoCon = styled.div<ILocation>`
 display: flex;
 flex-direction: row;
 align-items: center;

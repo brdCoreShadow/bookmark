@@ -12,6 +12,12 @@ export interface IQuestionItem {
     answer:string,
 }
 
-export interface ILogo {
+export interface ILocation {
     location:string;
+}
+
+export interface IToggle {
+    isShare:boolean;
+    openShare:()=>void;
+    closeShare:()=>void;
 }
