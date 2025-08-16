@@ -13,7 +13,7 @@ export interface IQuestionItem {
 }
 
 export interface ILocation {
-    location:string;
+    location?:string;
 }
 
 export interface IToggle {

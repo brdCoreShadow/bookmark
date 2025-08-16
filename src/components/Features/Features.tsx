@@ -17,7 +17,7 @@ const Features: React.FC = () => {
           them on the go.
         </p>
       </SC.ContentCon>
-      <ul>
+      <SC.List>
         <SC.Item isChecked={checked === "simple" ? true : false}>
           <button type="button" onClick={() => handleChecked("simple")}>
             Simple Bookmarking
@@ -33,7 +33,7 @@ const Features: React.FC = () => {
             Easy Sharing
           </button>
         </SC.Item>
-      </ul>
+      </SC.List>
     </SC.FeaturesCon>
   );
 };

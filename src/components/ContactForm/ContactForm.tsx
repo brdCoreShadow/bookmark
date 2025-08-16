@@ -15,7 +15,7 @@ const ContactForm: React.FC = () => {
 
   return (
     <SC.MainContent>
-      <form action="submit">
+      <SC.FormStyled action="submit">
         <SC.InputCon
           isError={formik.touched.email && formik.errors.email ? true : false}
         >
@@ -34,7 +34,7 @@ const ContactForm: React.FC = () => {
           )}
         </SC.InputCon>
         <SC.SubmitBtn>Contact Us</SC.SubmitBtn>
-      </form>
+      </SC.FormStyled>
     </SC.MainContent>
   );
 };

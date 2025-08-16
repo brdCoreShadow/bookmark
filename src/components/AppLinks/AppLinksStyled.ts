@@ -1,10 +1,25 @@
 import styled from "@emotion/styled";
+import type { ILocation } from "../../utils/types";
 
-export const List = styled.ul``;
+export const List = styled.ul<ILocation>`
+  @media (min-width: 1280px) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
 
-export const Item = styled.li`
+    margin-right: 48px;
+    margin-left: 64px;
+  }
+`;
+
+export const Item = styled.li<ILocation>`
   &:not(:last-of-type) {
     margin-bottom: 32px;
+
+    @media (min-width: 1280px) {
+      margin-bottom: 0;
+      margin-right: 48px;
+    }
   }
 
   & > a {
@@ -17,6 +32,14 @@ export const Item = styled.li`
     color: #fff;
 
     transition: color 0.3s;
+
+    @media (min-width: 1280px) {
+      font-size: 13px;
+      line-height: 1.3;
+      letter-spacing: 1.5px;
+
+      color: ${({location}) => location === "deskHeader" ? "#242a45" : "#fff"}
+    }
 
     &:hover,
     &:focus,

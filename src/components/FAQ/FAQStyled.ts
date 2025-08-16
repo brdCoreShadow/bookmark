@@ -4,6 +4,14 @@ export const FAQCon = styled.div`
   margin-bottom: 124px;
 
   text-align: center;
+
+  @media (min-width: 1280px) {
+    width: 540px;
+
+    margin-bottom: 148px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 `;
 
 export const ContentCon = styled.div`

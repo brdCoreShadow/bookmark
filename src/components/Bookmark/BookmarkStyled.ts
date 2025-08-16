@@ -4,6 +4,15 @@ import bgBookmark from "../../assets/images/bgBookmark.png";
 
 export const BookmarkCon = styled.div`
   margin-bottom: 76px;
+
+  @media (min-width: 1280px) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 238px;
+  }
 `;
 
 export const PicThumb = styled.div`
@@ -15,6 +24,10 @@ export const PicThumb = styled.div`
   margin-bottom: 70px;
   margin-left: auto;
   margin-right: auto;
+
+  @media (min-width: 1280px) {
+    width: 536px;
+  }
 
   &::before {
     position: absolute;
@@ -30,11 +43,21 @@ export const PicThumb = styled.div`
     content: "";
 
     background-image: url(${bgBookmark});
+
+    @media (min-width: 1280px) {
+      transform: translate(-20%, 24%);
+    }
   }
 `;
 
 export const ContentCon = styled.div`
   text-align: center;
+
+  @media (min-width: 1280px) {
+    width: 445px;
+
+    text-align: left;
+  }
 
   & > h3 {
     font-size: 24px;
@@ -43,6 +66,14 @@ export const ContentCon = styled.div`
     letter-spacing: -0.08px;
 
     color: #242a45;
+
+    @media (min-width: 1280px) {
+      margin-bottom: 16px;
+
+      font-size: 32px;
+      line-height: 1.6;
+      letter-spacing: -0.1px;
+    }
   }
 
   & > p {
@@ -52,6 +83,13 @@ export const ContentCon = styled.div`
     line-height: 1.7;
 
     opacity: 0.5;
+
+    @media (min-width: 1280px){
+        margin-bottom: 32px;
+
+        font-size: 18px;
+        line-height: 1.6;
+    }
   }
 
   & > button {
