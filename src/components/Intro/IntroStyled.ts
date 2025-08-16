@@ -4,6 +4,15 @@ import bgIntroMob from "../../assets/images/bgIntroMob.png";
 
 export const IntroCon = styled.div`
   margin-bottom: 140px;
+
+  @media (min-width: 1280px) {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 180px;
+  }
 `;
 
 export const PicThumb = styled.div`
@@ -11,12 +20,21 @@ export const PicThumb = styled.div`
 
   padding-bottom: 94px;
 
+  @media (min-width: 1280px) {
+    padding-bottom: 0;
+  }
+
   & > img {
     width: 313px;
     height: 209px;
 
     margin-left: auto;
     margin-right: auto;
+
+    @media (min-width: 1280px) {
+      width: 579px;
+      height: 386px;
+    }
   }
 
   &::after {
@@ -36,11 +54,21 @@ export const PicThumb = styled.div`
 
     background-image: url(${bgIntroMob});
     background-repeat: no-repeat;
+
+    @media (min-width: 1280px) {
+      transform: translate(100px, 0);
+    }
   }
 `;
 
 export const ContentCon = styled.div`
   text-align: center;
+
+  @media (min-width: 1280px) {
+    width: 38%;
+
+    text-align: left;
+  }
   & > h3 {
     margin-bottom: 16px;
 
@@ -50,6 +78,14 @@ export const ContentCon = styled.div`
     font-weight: 500;
 
     color: #242a45;
+
+    @media (min-width: 1280px){
+        margin-bottom: 24px;
+
+        font-size: 48px;
+        line-height: 1.08;
+        letter-spacing: -0.15px;
+    }
   }
 
   & > p {
@@ -61,6 +97,13 @@ export const ContentCon = styled.div`
     color: #242a45;
 
     opacity: 0.5;
+
+    @media (min-width: 1280px){
+        margin-bottom: 32px;
+
+        font-size: 18px;
+        line-height: 1.6;
+    }
   }
 `;
 
@@ -88,9 +131,22 @@ export const BtnCon = styled.div`
 
     transition: all 0.3s;
 
+    @media (min-width: 1280px){
+        margin-right: 16px;
+
+        padding-left: 24px;
+        padding-right: 24px;
+
+        font-size: 14px;
+        line-height: 2;
+        font-weight: 500;
+    }
+
     &:hover,
     &:focus,
     &:active {
+      cursor: pointer;
+
       color: #5267df;
 
       background-color: #fff;
@@ -115,6 +171,15 @@ export const BtnCon = styled.div`
 
     box-shadow: 0 20px 25px rgba(0, 0, 0, 0.2), 0 10px 10px rgba(0, 0, 0, 0.15);
     transition: all 0.3s;
+
+@media (min-width: 1280px){
+        padding-left: 24px;
+        padding-right: 24px;
+
+        font-size: 14px;
+        line-height: 2;
+        font-weight: 500;
+    }
 
     &:hover,
     &:focus,

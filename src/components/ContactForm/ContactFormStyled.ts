@@ -6,6 +6,18 @@ interface IPropsStyled {
 
 export const MainContent = styled.div``;
 
+export const FormStyled = styled.form`
+width: 423px;
+
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: center;
+
+margin-left: auto;
+margin-right: auto;
+`
+
 export const InputCon = styled.div<IPropsStyled>`
   position: relative;
 
@@ -16,6 +28,13 @@ export const InputCon = styled.div<IPropsStyled>`
   border: ${({ isError }) => (isError ? "1px solid #FA5959" : "none")};
 
   overflow: ${({ isError }) => (!isError ? "hidden" : "none")};
+
+  @media (min-width: 1280px){
+    width: 300px;
+
+    margin-bottom: 0;
+    margin-right: 16px;
+  }
 
   & > input {
     width: 100%;
@@ -104,6 +123,10 @@ export const SubmitBtn = styled.button`
   background-color: #fa5959;
 
   border-radius: 6px;
+
+  @media (min-width: 1280px){
+    width: 126px;
+  }
 
   &:hover,
   &:focus,
